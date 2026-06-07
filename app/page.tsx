@@ -305,8 +305,7 @@ function CaptureForm({
 
       <div className="mb-8 rounded-3xl border border-[#464554] bg-[#171f33] p-5">
         <p className="text-lg leading-8 text-[#dae2fd]">
-          💡 Every high-value business starts by capturing recurring friction.
-          Be detailed about the pain.
+          💡 A detailed Log of a problem is half the Solution.
         </p>
       </div>
 
